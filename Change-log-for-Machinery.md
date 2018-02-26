@@ -16,8 +16,8 @@
 * `Added tagout in case if the asset is in different mode`
 ### 133ED01
 * `Changed Powerloss logic to detect powerloss even if it is a power disconnect`
-//										:	Resolved an issue where Fault codes would not trigger if there are multiple faults and no faults reset
-//										:	Increased IDLE distance from 20m to 50m
-//										:	Added GPS validity to Geofence events
-//										:	Removed Power disconnect
-//										:	Removed Geofences
+* `Resolved an issue where Fault codes would not trigger if there are multiple faults and no faults reset`
+* `Increased IDLE distance from 20m to 50m`
+* `Added GPS validity to Geofence events`
+* `Removed Power disconnect`
+* `Removed Geofences`
