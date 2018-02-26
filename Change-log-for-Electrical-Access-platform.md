@@ -1,0 +1,20 @@
+### 133ECED
+* `First Build`
+//133ECEE
+* `Added condition to prevent towing while ignition is filtered`
+* `Resolved an issue where If tagged in and the device boots up, tagout timer and pin timer is started for 5s`
+### 133ECEF
+* `Seperated RPM based Ignition logic from Analog Vehicles`
+* `Added Ignition filter when Journey periodic is sent to prevent false periodic message`
+* `Resolved a minor issue where there might not be a tagout if he tag in while keeping the ACC On without starting the vehicle`
+### 13ECF3
+* `Added one second timer for hourmeter`
+### 133ECF5
+* `Resolved an issue where Multiple tagin before tagout results in a fake tag in and added tagout timer with every tap of the card`
+* `Resolved a minor issue where boot reason in power up message was mapped wrong in the message format`
+### 133ECF6
+* `Added tagout in case if the asset is in different mode`
+### 133ED01
+* `Changed Powerloss logic`
+* `Removed Power disconnect event`
+* `Removed Geofences`
