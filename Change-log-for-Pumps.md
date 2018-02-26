@@ -12,6 +12,6 @@
 ### 133ED01
 * `Changed Powerloss logic to detect powerloss even if it is a power disconnect`
 * `Resolved an issue where Fault codes would not trigger if there are multiple faults and no faults reset`
-* `Asset shutdown logic improved
+* `Asset shutdown logic improved`
 * `Added timer inactive filter to protect starter motor of the pump while remote starting the pump`
-* `Removed Geofences
+* `Removed Geofences`
