@@ -15,3 +15,6 @@
 * `Asset shutdown logic improved`
 * `Added timer inactive filter to protect starter motor of the pump while remote starting the pump`
 * `Removed Geofences`
+### 133ED04
+* `Resolved an issue where starvation start would not come in case of ign off while the starvation flag is raised and not confirmed`
+* `Added one second timer protection`
