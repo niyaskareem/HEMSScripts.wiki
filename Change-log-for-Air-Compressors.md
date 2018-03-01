@@ -15,3 +15,5 @@
 * `Removed Power disconnect event`
 * `Removed Geofences`
 * `Changed the replaces to match the message format`
+### 133ED04
+* `Added one second timer protection`
