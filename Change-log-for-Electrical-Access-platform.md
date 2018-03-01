@@ -18,3 +18,5 @@
 * `Changed Powerloss logic`
 * `Removed Power disconnect event`
 * `Removed Geofences`
+### 133ED04
+* `Added one second timer protection`
