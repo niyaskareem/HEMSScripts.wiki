@@ -21,3 +21,5 @@
 * `Added GPS validity to Geofence events`
 * `Removed Power disconnect`
 * `Removed Geofences`
+### 133ED04
+* `Added one second timer protection`
