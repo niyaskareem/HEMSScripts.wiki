@@ -17,3 +17,4 @@
 * `Overspeed reworked to stop sending overspeed end when vehicle move down bridges`
 * `Added date and time to Fault events`
 * `Improved powerloss filtering`
+* `Heartbeat messages to have Devicename and Startupreason`
